@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #03A6A1;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.header-img {
+    width: 230px;
+    margin-top: 20px;
+}
+
+h1 {
+    margin-top: 10px;
+}
+
+.menu {
+    margin: 20px 0;
+}
+
+.menu button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.section {
+    display: none;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    background: rgb(143, 219, 160);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.program-img {
+    width: 350px;
+    margin-bottom: 10px;
+}
+
+input, select {
+    margin: 8px;
+    padding: 8px;
+    font-size: 14px;
+    width: 70%;
+    max-width: 250px;
+}
+
+button {
+    padding: 8px 15px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.jam {
+    font-size: 48px;
+    color: #080808;
+    margin-top: 20px;
+}
+
+.lampu-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.lampu {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: gray;
+    cursor: pointer;
+}
+
+.lampu.nyala {
+    background-color: yellow;
+}
+
+.footer {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #A0C878;
+    border-top: 1px solid #ccc;
+    text-align: center;
+    font-size: 16px;
+    font-style: italic;
+    color: #c00e0e;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio m.imam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Gambar utama -->
+    <img src="fotoku.jpg" alt="Logo Utama" class="header-img">
+
+    <h1>5 program tugas algoritme</h1>
+    <br>Memperkenalkan nama saya muhammad Imam Bulgini mahasiswa di <br>
+    Stikom Muhammadiyah Batam semester dua jurusan teknik informatika <br>
+    tugas algoritme dan pemograman ini semoga bisa membantu <br>
+    silahkan pilih program yang akan anda gunakan
+    <div class="menu">
+        <button onclick="showSection('kalkulator')">Kalkulator</button>
+        <button onclick="showSection('kasir')">Kasir</button>
+        <button onclick="showSection('segitiga')">Luas Segitiga</button>
+        <button onclick="showSection('jam')">Jam Digital</button>
+        <button onclick="showSection('lampu')">Lampu Paralel/Seri</button>
+    </div>
+
+    <!-- Kalkulator -->
+    <section id="kalkulator" class="section">
+        <img src="ft kalkulator.jpg" alt="Kalkulator" class="program-img">
+        <h2>Kalkulator</h2>
+        <input type="number" id="angka1" placeholder="Angka pertama">
+        <select id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+        <input type="number" id="angka2" placeholder="Angka kedua">
+        <button onclick="hitungKalkulator()">Hitung</button>
+        <p>Hasil: <span id="hasilKalkulator"></span></p>
+    </section>
+
+    <!-- Kasir -->
+    <section id="kasir" class="section">
+        <img src="foto kasir.jpg" alt="Kasir" class="program-img">
+        <h2>Kasir</h2>
+        <input type="text" id="namaBarang" placeholder="Nama Barang">
+        <input type="number" id="hargaBarang" placeholder="Harga">
+        <input type="number" id="jumlahBarang" placeholder="Jumlah">
+        <button onclick="tambahBarang()">Tambah</button>
+        <ul id="daftarBelanja"></ul>
+        <p>Total: Rp <span id="totalKasir">0</span></p>
+    </section>
+
+    <!-- Luas Segitiga -->
+    <section id="segitiga" class="section">
+        <img src="luas segitiga.png" alt="Segitiga" class="program-img">
+        <h2>Luas Segitiga</h2>
+        <input type="number" id="alas" placeholder="Alas">
+        <input type="number" id="tinggi" placeholder="Tinggi">
+        <button onclick="hitungLuas()">Hitung</button>
+        <p>Luas: <span id="hasilLuas"></span></p>
+    </section>
+
+    <!-- Jam Digital -->
+    <section id="jam" class="section">
+        <img src="jam digital.jpg" alt="Jam Digital" class="program-img">
+        <h2>Jam Digital</h2>
+        <div id="jamDigital" class="jam"></div>
+    </section>
+
+    <!-- Lampu -->
+    <section id="lampu" class="section">
+        <img src="5 lampu.jpg" alt="Lampu" class="program-img">
+        <h2>Lampu Paralel / Seri</h2>
+        <br>silahkan klik bola lampunya jika ingin hidup atau mati
+        <select id="modeLampu" onchange="aturLampu()">
+            <option value="">Pilih Mode</option>
+            <option value="paralel">Paralel</option>
+            <option value="seri">Seri</option>
+        </select>
+        <div id="lampuContainer" class="lampu-container"></div>
+    </section>
+
+    <!-- Ucapan Terima Kasih -->
+    <footer class="footer">
+        <p>🙏 Terima kasih telah berkunjung ke program multifungsi ini. Semoga bermanfaat! 🙏</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
